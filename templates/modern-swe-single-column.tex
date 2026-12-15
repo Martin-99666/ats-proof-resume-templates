@@ -1,0 +1,93 @@
+% Clean Single-Column SWE Resume (ATS-Safe LaTeX)
+% Compiles cleanly with pdflatex (Overleaf / TeX Live) with selectable UTF-8 ToUnicode text.
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\addtolength{\oddsidemargin}{-0.45in}
+\addtolength{\evensidemargin}{-0.45in}
+\addtolength{\textwidth}{0.9in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{#2} \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeBullet}[1]{\item\small{#1\vspace{-2pt}}}
+
+\begin{document}
+
+%---------- CONTACT HEADER (BODY TEXT — NEVER FANCYHDR) ----------
+\begin{center}
+  {\Huge \scshape Alex Rivera} \\ \vspace{4pt}
+  \small (415) 555-0194 $|$ \href{mailto:alex.rivera@example.com}{alex.rivera@example.com} $|$
+  \href{https://linkedin.com/in/alexrivera}{linkedin.com/in/alexrivera} $|$
+  \href{https://github.com/alexrivera}{github.com/alexrivera}
+\end{center}
+
+%---------- SUMMARY ----------
+\section{Summary}
+\small{Full-Stack Software Engineer with 5+ years shipping high-throughput TypeScript, React, Go, and PostgreSQL web platforms. Specialized in idempotent payment pipelines, Core Web Vitals optimization, and multi-tenant SaaS security.}
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \resumeSubheading
+    {Senior Software Engineer}{Jan 2022 -- Present}
+    {Northstar Cloud}{San Francisco, CA}
+    \begin{itemize}[leftmargin=0.18in]
+      \resumeBullet{Architected idempotent webhook billing in TypeScript and PostgreSQL, eliminating duplicate credit grants across 180K monthly events.}
+      \resumeBullet{Introduced read-through Redis caching and composite database indexes, lowering p95 API latency from 820ms to 95ms.}
+      \resumeBullet{Sharded 90+ Playwright E2E regression tests in GitHub Actions, shrinking PR CI turnaround from 34m to 7m.}
+    \end{itemize}
+
+  \resumeSubheading
+    {Software Engineer}{Mar 2020 -- Dec 2021}
+    {Harbor Analytics}{Seattle, WA}
+    \begin{itemize}[leftmargin=0.18in]
+      \resumeBullet{Engineered virtualized React analytics tables and PDF export workers serving 45K daily enterprise users.}
+      \resumeBullet{Remediated 38 WCAG 2.2 AA accessibility issues and automated schema validation across REST endpoints.}
+    \end{itemize}
+\end{itemize}
+
+%---------- EDUCATION ----------
+\section{Education}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \resumeSubheading
+    {University of Washington}{Seattle, WA}
+    {B.S. in Computer Science}{May 2020}
+\end{itemize}
+
+%---------- SKILLS ----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \small{\item{
+    \textbf{Languages:} TypeScript, JavaScript, Python, Go, SQL (PostgreSQL, SQLite) \\
+    \textbf{Frameworks \& Cloud:} React, Next.js, Node.js, Cloudflare Workers, Docker, Kubernetes, AWS, Terraform \\
+    \textbf{Testing \& Security:} Playwright, Vitest, OAuth2/RBAC, OpenTelemetry, CI/CD (GitHub Actions)
+  }}
+\end{itemize}
+
+\end{document}

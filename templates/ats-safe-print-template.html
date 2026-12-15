@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera — Single-Column ATS Resume</title>
+    <style>
+      @page {
+        size: letter;
+        margin: 0.55in 0.65in;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        max-width: 760px;
+        padding: 36px 28px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.42;
+        color: #111827;
+        background: #ffffff;
+      }
+      @media print {
+        body {
+          padding: 0;
+          max-width: none;
+        }
+      }
+      header {
+        border-bottom: 1.5px solid #111827;
+        padding-bottom: 10px;
+        margin-bottom: 14px;
+      }
+      h1 {
+        margin: 0 0 4px 0;
+        font-size: 20pt;
+        letter-spacing: -0.02em;
+      }
+      .contact {
+        font-size: 9.5pt;
+        color: #374151;
+      }
+      h2 {
+        margin: 14px 0 6px 0;
+        font-size: 11pt;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        border-bottom: 1px solid #d1d5db;
+        padding-bottom: 2px;
+      }
+      .role-header {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 600;
+        margin-top: 8px;
+      }
+      .role-sub {
+        display: flex;
+        justify-content: space-between;
+        font-style: italic;
+        color: #374151;
+        margin-bottom: 4px;
+      }
+      ul {
+        margin: 4px 0 8px 18px;
+        padding: 0;
+      }
+      li {
+        margin-bottom: 3px;
+      }
+      p {
+        margin: 4px 0 8px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Alex Rivera</h1>
+      <div class="contact">
+        San Francisco, CA | (415) 555-0194 | alex.rivera@example.com | linkedin.com/in/alexrivera
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Senior Software Engineer with 5+ years delivering scalable B2B web systems in TypeScript, Python,
+        and PostgreSQL. Focused on low-latency APIs, resilient payment integrations, and WCAG-compliant UI.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="role-header">
+        <span>Senior Software Engineer</span>
+        <span>Jan 2022 - Present</span>
+      </div>
+      <div class="role-sub">
+        <span>Northstar Cloud</span>
+        <span>San Francisco, CA</span>
+      </div>
+      <ul>
+        <li>Architected idempotent billing webhook ingestion across 180K monthly events with zero double-grants.</li>
+        <li>Reduced p95 analytics API latency by 88% (820ms to 95ms) using Redis caching and composite SQL indexes.</li>
+        <li>Built automated Playwright &amp; unit CI pipelines, cutting release regression cycles by 70%.</li>
+      </ul>
+
+      <div class="role-header">
+        <span>Software Engineer</span>
+        <span>Mar 2020 - Dec 2021</span>
+      </div>
+      <div class="role-sub">
+        <span>Harbor Analytics</span>
+        <span>Seattle, WA</span>
+      </div>
+      <ul>
+        <li>Delivered accessible React &amp; TypeScript cohort reporting tables used by 45K daily enterprise users.</li>
+        <li>Automated SQL data reconciliation reports saving operations analysts 12 hours weekly.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="role-header">
+        <span>B.S. in Computer Science — University of Washington</span>
+        <span>May 2020</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p><strong>Languages:</strong> TypeScript, JavaScript, Python, Go, SQL (PostgreSQL)</p>
+      <p><strong>Cloud &amp; Frameworks:</strong> React, Node.js, Docker, Kubernetes, Cloudflare Workers, AWS, CI/CD</p>
+    </section>
+  </body>
+</html>
